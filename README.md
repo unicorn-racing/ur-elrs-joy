@@ -20,7 +20,19 @@ joystick's deadman button is the first way to stop the car.
 Mapping (launch defaults): throttle `axes[1]` = CH2, steering `axes[3]` = CH0 (inverted), A = CH7, LB = CH5,
 RB = CH6; per-axis calibration (min, mid, max) in `launch/elrs_joy.launch.xml`.
 
-## Use
+## Install and run
+
+### With an agent
+
+```text
+Clone https://github.com/unicorn-racing/ur-elrs-joy into a ROS 2 (Jazzy or Humble) workspace, read README.md, install
+the udev rule, build and launch it following "Install and run -> By hand", and show me /joy while I move the sticks.
+Ask before using sudo.
+```
+
+The agent installs the udev rule (sudo), builds the package and checks that `/joy` changes with the transmitter.
+
+### By hand
 
 ```bash
 sudo udev/udev_rules_elrs.sh          # /dev/ELRS_FT232 (FT232RL) and /dev/ELRS (CP2102)
